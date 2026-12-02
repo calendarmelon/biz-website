@@ -1,4 +1,4 @@
-import{d as a}from"./index-xiH-Z4S9.js";const _=(t,e)=>{},m=(t,e)=>{},p=(t,e,r=!0)=>{if(!r){if(e){console.error(`[ERR] ${t}`,e);return}console.error(`[ERR] ${t}`)}},s={log:_,info:m,error:p},R=async(t,e={})=>{try{let r=a.from("employees").select(`
+import{d as a}from"./index-0bTB1f8I.js";const _=(t,e)=>{},m=(t,e)=>{},p=(t,e,r=!0)=>{if(!r){if(e){console.error(`[ERR] ${t}`,e);return}console.error(`[ERR] ${t}`)}},s={log:_,info:m,error:p},R=async(t,e={})=>{try{let r=a.from("employees").select(`
         *,
         user:profiles!employees_user_id_fkey(full_name, phone, avatar_url),
         created_by_user:profiles!employees_created_by_fkey(full_name),
