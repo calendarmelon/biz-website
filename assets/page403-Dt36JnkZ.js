@@ -1,0 +1,1 @@
+const e="403",o="Access Denied",s="You don't have permission to access this resource.",t="Go to Dashboard",c={title:"403",heading:o,description:s,goToDashboard:t};export{c as default,s as description,t as goToDashboard,o as heading,e as title};

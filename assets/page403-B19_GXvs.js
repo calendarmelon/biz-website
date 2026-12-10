@@ -1,0 +1,1 @@
+const s="403",o="Odmowa dostępu",t="Nie masz uprawnień do dostępu do tego zasobu.",e="Przejdź do panelu",a={title:"403",heading:o,description:t,goToDashboard:e};export{a as default,t as description,e as goToDashboard,o as heading,s as title};

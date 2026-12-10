@@ -1,0 +1,1 @@
+const n="404",t="عذرًا! لقد ضللت الطريق.",o="الصفحة التي تبحث عنها غير موجودة.",c="ماذا تبحث عنه؟",s="بحث",e="العودة إلى تسجيل الدخول",a={title:"404",heading:t,description:o,searchPlaceholder:c,searchButton:"بحث",backToLogin:e};export{e as backToLogin,a as default,o as description,t as heading,s as searchButton,c as searchPlaceholder,n as title};

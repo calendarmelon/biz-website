@@ -1,0 +1,1 @@
+const e="403",t="Доступ запрещён",o="У вас нет разрешения на доступ к этому ресурсу.",s="Перейти в панель управления",n={title:"403",heading:t,description:o,goToDashboard:s};export{n as default,o as description,s as goToDashboard,t as heading,e as title};

@@ -1,0 +1,1 @@
+const n="404",o="Ups! Zgubiłeś się.",t="Strona, której szukasz, nie została znaleziona.",a="Czego szukasz?",s="Szukaj",e="Powrót do logowania",c={title:"404",heading:o,description:t,searchPlaceholder:a,searchButton:s,backToLogin:e};export{e as backToLogin,c as default,t as description,o as heading,s as searchButton,a as searchPlaceholder,n as title};

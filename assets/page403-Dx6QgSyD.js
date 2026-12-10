@@ -1,0 +1,1 @@
+const e="403",t="تم رفض الوصول",o="ليس لديك إذن للوصول إلى هذا المورد.",s="الذهاب إلى لوحة التحكم",n={title:"403",heading:t,description:o,goToDashboard:s};export{n as default,o as description,s as goToDashboard,t as heading,e as title};
