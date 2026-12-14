@@ -1,1 +1,0 @@
-var e=`403`,t=`Odmowa dostępu`,n=`Nie masz uprawnień do dostępu do tego zasobu.`,r=`Przejdź do panelu`,i={title:`403`,heading:t,description:n,goToDashboard:r};export{i as default,n as description,r as goToDashboard,t as heading,e as title};

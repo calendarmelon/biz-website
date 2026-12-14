@@ -1,1 +1,0 @@
-var e=`403`,t=`تم رفض الوصول`,n=`ليس لديك إذن للوصول إلى هذا المورد.`,r=`الذهاب إلى لوحة التحكم`,i={title:`403`,heading:t,description:n,goToDashboard:r};export{i as default,n as description,r as goToDashboard,t as heading,e as title};

@@ -1,1 +1,0 @@
-var e=`404`,t=`Ups! Zgubiłeś się.`,n=`Strona, której szukasz, nie została znaleziona.`,r=`Czego szukasz?`,i=`Szukaj`,a=`Powrót do logowania`,o={title:`404`,heading:t,description:n,searchPlaceholder:r,searchButton:i,backToLogin:a};export{a as backToLogin,o as default,n as description,t as heading,i as searchButton,r as searchPlaceholder,e as title};

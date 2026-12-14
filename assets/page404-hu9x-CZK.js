@@ -1,1 +1,0 @@
-var e=`404`,t=`Упс! Вы заблудились.`,n=`Страница, которую вы ищете, не найдена.`,r=`Что вы ищете?`,i=`Поиск`,a=`Вернуться к входу`,o={title:`404`,heading:t,description:n,searchPlaceholder:r,searchButton:i,backToLogin:a};export{a as backToLogin,o as default,n as description,t as heading,i as searchButton,r as searchPlaceholder,e as title};

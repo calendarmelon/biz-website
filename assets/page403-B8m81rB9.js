@@ -1,1 +1,0 @@
-var e=`403`,t=`Доступ запрещён`,n=`У вас нет разрешения на доступ к этому ресурсу.`,r=`Перейти в панель управления`,i={title:`403`,heading:t,description:n,goToDashboard:r};export{i as default,n as description,r as goToDashboard,t as heading,e as title};

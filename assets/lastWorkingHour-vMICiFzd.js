@@ -1,1 +1,0 @@
-var e=`23:59`,t=t=>typeof t!=`string`||!t?t:t===`00:00`||t>`23:59`?e:t,n=(e,n)=>e&&Object.fromEntries(Object.entries(e).map(([e,r])=>!r||typeof r!=`object`||Array.isArray(r)||!(n in r)?[e,r]:[e,{...r,[n]:t(r[n])}]));export{t as n,n as r,e as t};
