@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<!--
+* CoreUI Free React.js Admin Template
+* @version v5.4.0
+* @link https://coreui.io/product/free-react-admin-template/
+* Copyright (c) 2025 creativeLabs Łukasz Holeczek
+* Licensed under MIT (https://github.com/coreui/coreui-free-react-admin-template/blob/main/LICENSE)
+-->
+<html lang="ar" dir="rtl" translate="no">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="google" content="notranslate">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="Naanna Business Web Panel">
+  <meta name="author" content="Łukasz Holeczek">
+  <meta name="keyword" content="Bootstrap,Admin,Template,Open,Source,CSS,SCSS,HTML,RWD,Dashboard,React">
+  <title>Naanna Business Web Panel</title>
+  <!-- Installable app (PWA): see src/pwa/. LocaleProvider swaps the manifest
+       and the iOS title to the panel's language. -->
+  <link rel="manifest" href="/manifest.ar.json">
+  <meta name="theme-color" content="#00665c">
+  <meta name="apple-mobile-web-app-title" content="Naanaa Biz">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <!-- Chrome fires beforeinstallprompt once, often before React mounts: keep
+       it for the install banner (src/pwa/useInstallPrompt.js). preventDefault
+       swaps Chrome's own mini-infobar for that banner. -->
+  <script>
+    window.addEventListener('beforeinstallprompt', function (e) {
+      e.preventDefault()
+      window.__deferredInstallPrompt = e
+      window.dispatchEvent(new Event('installpromptready'))
+    })
+  </script>
+  <script type="module" crossorigin src="/assets/index-Fa7m5Jzy.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-BLXQ4ufn.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor-Bss6qGM2.js">
+  <link rel="modulepreload" crossorigin href="/assets/redux-DwROG8ZF.js">
+  <link rel="modulepreload" crossorigin href="/assets/_virtual-BVRAP_XL.js">
+  <link rel="modulepreload" crossorigin href="/assets/props-DVw3a7NY.js">
+  <link rel="modulepreload" crossorigin href="/assets/AuthContext-CIzS_MdD.js">
+  <link rel="stylesheet" crossorigin href="/assets/index-OkmqwEb7.css">
+</head>
+
+<body>
+  <noscript>
+    You need to enable JavaScript to run this app
+  </noscript>
+  <div id="root"></div>
+  <!-- built files will be auto injected -->
+</body>
+
+</html>

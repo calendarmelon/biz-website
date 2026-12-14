@@ -1,0 +1,1 @@
+var e=e=>({data:null,error:e.message,errorCode:e.code??null});export{e as t};
