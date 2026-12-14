@@ -1,0 +1,1 @@
+var e=`404`,t=`Oops! You're lost.`,n=`The page you are looking for was not found.`,r=`What are you looking for?`,i=`Search`,a=`Back to Login`,o={title:`404`,heading:t,description:n,searchPlaceholder:r,searchButton:i,backToLogin:a};export{a as backToLogin,o as default,n as description,t as heading,i as searchButton,r as searchPlaceholder,e as title};

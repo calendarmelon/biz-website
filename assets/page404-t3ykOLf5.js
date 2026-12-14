@@ -1,0 +1,1 @@
+var e=`404`,t=`عذرًا! لقد ضللت الطريق.`,n=`الصفحة التي تبحث عنها غير موجودة.`,r=`ماذا تبحث عنه؟`,i=`بحث`,a=`العودة إلى تسجيل الدخول`,o={title:`404`,heading:t,description:n,searchPlaceholder:r,searchButton:i,backToLogin:a};export{a as backToLogin,o as default,n as description,t as heading,i as searchButton,r as searchPlaceholder,e as title};
