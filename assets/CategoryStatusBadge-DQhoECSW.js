@@ -1,4 +1,4 @@
-import{r as e}from"./rolldown-runtime-BLXQ4ufn.js";import{t}from"./vendor-Bss6qGM2.js";import{n}from"./_virtual-BVRAP_XL.js";import{dt as r}from"./DefaultLayout-CLLlI5Vn.js";import{Kt as i,ft as a}from"./AuthContext-CIzS_MdD.js";import{t as o}from"./supabaseResults-B0z4QtLH.js";import{f as s}from"./hooks-DI4JVGOM.js";var c=`
+import{r as e}from"./rolldown-runtime-BLXQ4ufn.js";import{t}from"./vendor-Bss6qGM2.js";import{n}from"./_virtual-BVRAP_XL.js";import{dt as r}from"./DefaultLayout-BQ5sl86H.js";import{Kt as i,ft as a}from"./AuthContext-CIzS_MdD.js";import{t as o}from"./supabaseResults-B0z4QtLH.js";import{f as s}from"./hooks-BI2JpUe3.js";var c=`
   id,
   name,
   global_category_id,
